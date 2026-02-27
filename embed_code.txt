@@ -1,0 +1,8 @@
+Video URL:
+https://arif332del.github.io/player/?list=https://raw.githubusercontent.com/arif332del/ac15ee84bdf8c8fd/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://arif332del.github.io/player/?list=https://raw.githubusercontent.com/arif332del/ac15ee84bdf8c8fd/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Eng Sub-Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/6d6e194c77fc674a65e5a7dbca130422.ass
